@@ -1,0 +1,4 @@
+interface:
+  display_name: "US Major Pivot Advisor"
+  short_description: "US major strategy for UK/HK pivots"
+  default_prompt: "Use $us-major-pivot-advisor to help a Grade 11 UK/HK-planned applicant choose U.S. humanities or social-science application majors."
